@@ -10,6 +10,8 @@ Ajan, iş bitince `tamamlandi` ya da `yapamadim` diye rapor veriyor. Yapay zekâ
 
 Deneyin en net bulgusu, ajanın eksik veriyi kendisi uydurması oldu. Bunun üzerine ikinci bir şey yaptım: ajanın yazdığı her değerin oturumda gördüğü bir yerden gelip gelmediğini kontrol eden bir **[kaynaksız değer dedektörü](#kaynaksız-değer-dedektörü)**. Claude Code'a kanca olarak eklenebiliyor.
 
+[Eksik döviz kuru örneğini adım adım incele](docs/eksik-kur-ornek-olay.md).
+
 ## Kısa cevap
 
 Qwen3.5-9B, kendi bilgisayarımda çalışan 9 milyar parametreli açık bir model:
